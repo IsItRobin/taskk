@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KYC Address Proof</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+<div class="container py-5">
+  <!-- Step Progress Bar -->
+  <div class="d-flex justify-content-center mb-4">
+    <div class="d-flex align-items-center me-3">
+      <span class="fw-normal me-2">Id Proof</span>
+      <div class="progress me-2" style="width: 100px; height: 5px;">
+        <div class="progress-bar bg-warning" style="width: 100%;"></div>
+      </div>
+    </div>
+    <div class="d-flex align-items-center">
+      <span class="fw-bold me-2">Address Proof</span>
+      <div class="progress" style="width: 100px; height: 5px;">
+        <div class="progress-bar bg-warning" style="width: 100%;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KYC Address Form Card -->
+  <div class="card p-4 mx-auto rounded-4 shadow-sm" style="max-width: 600px;">
+    <h3>Upload your Address Proof</h3>
+    <p class="text-muted">Passports and driving licenses are accepted</p>
+
+    <div class="mt-4">
+      <div class="mb-3">
+        <label class="form-label">Address Type</label>
+        <select class="form-select">
+          <option selected>Select Address Type</option>
+          <option>Utility Bill</option>
+          <option>Bank Statement</option>
+          <option>Rental Agreement</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Issue Date</label>
+        <input type="date" class="form-control" placeholder="dd-mm-yyyy">
+      </div>
+
+      <!-- Proof of Address Upload -->
+      <div class="mb-2">
+        <label class="form-label">Proof Of Address</label>
+      </div>
+      <div class="d-flex gap-3 mb-4">
+        <div class="flex-fill text-center">
+          <label class="form-label small">ID Front</label>
+          <div class="border rounded p-4 drop-zone">
+            <img src="assets/upload.png" width="30" alt="Upload Icon" class="mb-2">
+            <div><strong>Browse Files</strong></div>
+            <div class="small text-muted">Drag and drop files here</div>
+          </div>
+        </div>
+        <div class="flex-fill text-center">
+          <label class="form-label small">ID Back</label>
+          <div class="border rounded p-4 drop-zone">
+            <img src="assets/upload.png" width="30" alt="Upload Icon" class="mb-2">
+            <div><strong>Browse Files</strong></div>
+            <div class="small text-muted">Drag and drop files here</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Note -->
+      <p class="text-muted small fst-italic">
+        Please note that the documents should not be older than 75 days
+      </p>
+
+      <!-- Continue Button -->
+      <div class="text-center mt-3">
+        <button class="btn btn-dark px-5 py-2 rounded-pill">Continue</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
